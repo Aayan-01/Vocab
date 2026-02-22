@@ -1,0 +1,11 @@
+{
+  "name": "vocab-memory-coach",
+  "version": "1.0.0",
+  "description": "AI-powered vocabulary app inspired by Word Power Made Easy",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "test": "node --test"
+  }
+}

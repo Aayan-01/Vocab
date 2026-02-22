@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LexiRoot - Daily Vocabulary Mastery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <h1>LexiRoot</h1>
+      <p>10 words daily. 2-3 roots mastered. Built for long-term recall.</p>
+      <div class="controls">
+        <label for="level">Level</label>
+        <select id="level">
+          <option value="beginner">Beginner</option>
+          <option value="intermediate" selected>Intermediate</option>
+          <option value="advanced">Advanced</option>
+        </select>
+        <button id="generateBtn">Generate Today’s Lesson</button>
+      </div>
+      <p class="hint">Requires <code>GEMINI_API_KEY</code> from Google AI Studio on the server.</p>
+    </header>
+
+    <section id="status"></section>
+    <section id="lesson"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
